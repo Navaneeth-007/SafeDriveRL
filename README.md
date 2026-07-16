@@ -60,7 +60,7 @@ The script will:
 
 | Environment Initialization | Control Agent | Treatment Agent |
 |:--------------------------:|:-------------:|:---------------:|
-| <img src="screenshots/env_initialization.png" width="300"> | <img src="screenshots/control_agent.png" width="300"> | <img src="screenshots/treatment_agent.png" width="300"> |
+| <img src="screenshots/env_initialization.png" width="300"> | <img src="screenshots/control_agent.png" width="300"> | <img src="screenshots/treatement_agent.png" width="300"> |
 | **Evaluation** | **Summary Output** | **Average Treatment Result** |
 | <img src="screenshots/evaluation.png" width="300"> | <img src="screenshots/summary.png" width="300"> | <img src="screenshots/avg_treatment.png" width="300"> |
 
